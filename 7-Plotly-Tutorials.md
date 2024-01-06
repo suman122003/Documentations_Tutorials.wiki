@@ -2,6 +2,8 @@
 
 Documentation link: https://plotly.com/python/
 
+GitHub - https://github.com/plotly
+
 ## Fundamentals
 ### Plotly express [file](Plotly1_Fundamentals/plotly1_express.ipynb)
 Documentation link: https://plotly.com/python/plotly-express/
